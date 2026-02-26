@@ -9,6 +9,12 @@ image software.
 
 ---
 
+## Why this exists
+
+WebPrepImage was built to remove guesswork from web image preparation. It enforces 
+both pixel dimensions and file size limits in one predictable pass, without 
+uploading files or relying on presets.
+
 ## What it does
 
 - Batch processes images from a selected input folder
